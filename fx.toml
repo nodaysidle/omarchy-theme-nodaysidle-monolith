@@ -1,0 +1,11 @@
+# Afterburn-inspired visual effects for omarchy-theme-nodaysidle-monolith
+rotate_speed = 0
+glow_range = 10
+glow_power = 3
+glow_alpha = "35"
+dim = 0.12
+cursor_fx = "katana"
+ember_style = "burst"
+ember_flare = "FFFFFF"
+ember_ember = "CCCCCC"
+ember_rust = "555555"
