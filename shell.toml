@@ -15,7 +15,7 @@ active-border            = "#FFFFFF"
 active-border-foreground = "#FFFFFF"
 
 [controls]
-normal-color        = "#444449"
+normal-color        = "#787880"
 normal-fill-alpha   = 0.06
 normal-border       = "#222226"
 normal-border-width = 1
@@ -49,7 +49,7 @@ base-size = 11
 background       = "#050505"
 background-alpha = 0.98
 text             = "#EDEDED"
-border           = "#444449"
+border           = "#5C5C64"
 border-alpha     = 0.75
 
 [tooltip]
@@ -65,7 +65,7 @@ background-alpha = 0.98
 text             = "#EDEDED"
 border           = "#FFFFFF"
 border-alpha     = 0.90
-urgency-low      = "#444449"
+urgency-low      = "#787880"
 urgency-normal   = "#EDEDED"
 urgency-critical = "#FF4B4B"
 
