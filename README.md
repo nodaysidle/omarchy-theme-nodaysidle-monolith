@@ -22,7 +22,7 @@ Anchored in a deep pitch onyx carbon ground with high-contrast bone chalk white 
 | **Chalk White** | `#EDEDED` | Main typography & active headers (JetBrains Mono) |
 | **Subdued Slate** | `#888890` | Secondary typography & border gradient transitions |
 | **Charcoal Carbon** | `#222429` | Inactive window borders, sunken separators |
-| **Muted Ash** | `#55555C` | Line numbers, code comments, subtle metadata |
+| **Muted Ash** | `#5C5C64` | Line numbers, code comments, subtle metadata |
 | **Alert Red** | `#FF4B4B` | Minimalist urgency & critical notifications |
 
 ---

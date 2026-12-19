@@ -14,15 +14,15 @@ set -g fish_color_command ffffff --bold
 set -g fish_color_keyword cccccc --bold
 set -g fish_color_quote b5b5b5
 set -g fish_color_redirection d8d8d8
-set -g fish_color_end 55555c
+set -g fish_color_end 5c5c64
 set -g fish_color_error ff4b4b --bold
 set -g fish_color_param ededed
-set -g fish_color_comment 55555c
+set -g fish_color_comment 787880
 set -g fish_color_selection --background=222226
 set -g fish_color_search_match --background=222226
 set -g fish_color_operator ffffff
 set -g fish_color_escape e0e0e0
-set -g fish_color_autosuggestion 444449
+set -g fish_color_autosuggestion 787880
 EOF
 
   # 2. Update universal fish variables for active sessions
@@ -33,15 +33,15 @@ EOF
       set -U fish_color_keyword cccccc --bold
       set -U fish_color_quote b5b5b5
       set -U fish_color_redirection d8d8d8
-      set -U fish_color_end 55555c
+      set -U fish_color_end 5c5c64
       set -U fish_color_error ff4b4b --bold
       set -U fish_color_param ededed
-      set -U fish_color_comment 55555c
+      set -U fish_color_comment 787880
       set -U fish_color_selection --background=222226
       set -U fish_color_search_match --background=222226
       set -U fish_color_operator ffffff
       set -U fish_color_escape e0e0e0
-      set -U fish_color_autosuggestion 444449
+      set -U fish_color_autosuggestion 787880
     " >/dev/null 2>&1 || true
   fi
 
